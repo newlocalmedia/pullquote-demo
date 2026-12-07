@@ -18,7 +18,7 @@ Frontend JavaScript excludes the extract from assistive technology only after fi
 
 Saved HTML never hides the extract. Without JavaScript or this plugin, its text remains available. This is a discussion demonstrator, not an accessibility conformance claim or a production migration. Manual screen-reader testing remains outstanding. Feeds and exports still contain copied text.
 
-Source, proposal, and Playground demonstration: https://github.com/dknauss/pullquote-demo
+Source, proposal, and Playground demonstration: https://github.com/newlocalmedia/pullquote-demo
 
 == Installation ==
 
